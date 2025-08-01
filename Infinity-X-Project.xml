@@ -3,6 +3,8 @@
 
     <!--Remotes-->
     <remote name="dependencies"    fetch="https://github.com/linux4-bringup-priv"/>
+    <remote name="linaro"          fetch="https://github.com/LineageOS"/>
+    <remote name="hardware"        fetch="https://github.com/ProjectMatrixx-exynos9820"/>
 
     <!--Devices Trees-->
     <project path="device/samsung/d2x" remote="github" name="Infinity-X-Project/android_device_samsung_d2x" revision="infinity" />
@@ -15,7 +17,7 @@
     <project path="device/samsung/beyondx" remote="github" name="Infinity-X-Project/android_device_samsung_beyondx" revision="infinity" />
     <project path="device/samsung/f62" remote="github" name="Infinity-X-Project/android_device_samsung_f62" revision="infinity" />
     <project path="device/samsung/exynos9820-common" remote="github" name="Infinity-X-Project/android_device_samsung_exynos9820-common" revision="infinity" />
-    <project path="kernel/samsung/exynos9820" remote="github" name="ProjectMatrixx-exynos9820/android_kernel_samsung_exynos9820" revision="kernelsu" />
+    <project path="kernel/samsung/exynos9820" remote="github" name="ProjectMatrixx-exynos9820/android_kernel_samsung_exynos9820" revision="kernelsu-16" />
 
     <!--Vendors Trees-->
     <project name="android_vendor_samsung_beyond0lte"        path="vendor/samsung/beyond0lte"        remote="dependencies"       revision="lineage-22.2" />
@@ -30,13 +32,13 @@
     <project name="android_vendor_samsung_exynos9820-common" path="vendor/samsung/exynos9820-common" remote="dependencies"       revision="lineage-22.2" />
 
     <!-- Dependencies -->
-    <project name="android_device_samsung_slsi_sepolicy"               path="device/samsung_slsi/sepolicy"            remote="dependencies"        revision="lineage-22.2" />
-    <project name="android_hardware_samsung"                           path="hardware/samsung"                        remote="dependencies"        revision="lineage-22.2" />
-    <project name="android_hardware_samsung_slsi-linaro_graphics"      path="hardware/samsung_slsi-linaro/graphics"   remote="dependencies"        revision="lineage-22.2" />
-    <project name="android_hardware_samsung_slsi-linaro_config"        path="hardware/samsung_slsi-linaro/config"     remote="dependencies"        revision="lineage-22.2" />
-    <project name="android_hardware_samsung_slsi-linaro_exynos"        path="hardware/samsung_slsi-linaro/exynos"     remote="dependencies"        revision="lineage-22.2" />
-    <project name="android_hardware_samsung_slsi-linaro_openmax"       path="hardware/samsung_slsi-linaro/openmax"    remote="dependencies"        revision="lineage-22.2" />
-    <project name="android_hardware_samsung_slsi-linaro_exynos5"       path="hardware/samsung_slsi-linaro/exynos5"    remote="dependencies"        revision="lineage-22.2" />
-    <project name="android_hardware_samsung_slsi-linaro_interfaces"    path="hardware/samsung_slsi-linaro/interfaces" remote="dependencies"        revision="lineage-22.2" />
+    <project name="android_device_samsung_slsi_sepolicy"               path="device/samsung_slsi/sepolicy"            remote="linaro"        revision="lineage-22.2" />
+    <project name="android_hardware_samsung"                           path="hardware/samsung"                        remote="hardware"        revision="lineage-22.2" />
+    <project name="android_hardware_samsung_slsi-linaro_graphics"      path="hardware/samsung_slsi-linaro/graphics"   remote="linaro"        revision="lineage-22.2" />
+    <project name="android_hardware_samsung_slsi-linaro_config"        path="hardware/samsung_slsi-linaro/config"     remote="linaro"        revision="lineage-22.2" />
+    <project name="android_hardware_samsung_slsi-linaro_exynos"        path="hardware/samsung_slsi-linaro/exynos"     remote="linaro"        revision="lineage-22.2" />
+    <project name="android_hardware_samsung_slsi-linaro_openmax"       path="hardware/samsung_slsi-linaro/openmax"    remote="linaro"        revision="lineage-22.2" />
+    <project name="android_hardware_samsung_slsi-linaro_exynos5"       path="hardware/samsung_slsi-linaro/exynos5"    remote="linaro"        revision="lineage-22.2" />
+    <project name="android_hardware_samsung_slsi-linaro_interfaces"    path="hardware/samsung_slsi-linaro/interfaces" remote="linaro"        revision="lineage-22.2" />
     
 </manifest>
