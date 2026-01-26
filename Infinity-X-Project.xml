@@ -1,44 +1,49 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
+    <!-- Device Trees -->
+    <project name="Infinity-X-Project/android_device_samsung_beyond0lte" path="device/samsung/beyond0lte" remote="github" revision="infinity-qpr2" />
+    <project name="Infinity-X-Project/android_device_samsung_beyond1lte" path="device/samsung/beyond1lte" remote="github" revision="infinity-qpr2" />
+    <project name="Infinity-X-Project/android_device_samsung_beyond2lte" path="device/samsung/beyond2lte" remote="github" revision="infinity-qpr2" />
+    <project name="Infinity-X-Project/android_device_samsung_beyondx" path="device/samsung/beyondx" remote="github" revision="infinity-qpr2" />
+    <project name="Infinity-X-Project/android_device_samsung_d1" path="device/samsung/d1" remote="github" revision="infinity-qpr2" />
+    <project name="Infinity-X-Project/android_device_samsung_d1x" path="device/samsung/d1x" remote="github" revision="infinity-qpr2" />
+    <project name="Infinity-X-Project/android_device_samsung_d2s" path="device/samsung/d2s" remote="github" revision="infinity-qpr2" />
+    <project name="Infinity-X-Project/android_device_samsung_d2x" path="device/samsung/d2x" remote="github" revision="infinity-qpr2" />
+    <project name="Infinity-X-Project/android_device_samsung_exynos9820-common" path="device/samsung/exynos9820-common" remote="github" revision="infinity-qpr2" />
+    <project name="Infinity-X-Project/android_device_samsung_f62" path="device/samsung/f62" remote="github" revision="infinity-qpr2" />
 
-    <!--Remotes-->
-    <remote name="dependencies"    fetch="https://github.com/linux4-bringup-priv"/>
-    <remote name="linaro"          fetch="https://github.com/LineageOS"/>
-    <remote name="hardware"        fetch="https://github.com/ProjectMatrixx-exynos9820"/>
+    <!-- Dolby -->
+    <project name="swiitch-OFF-Lab/hardware_dolby" path="hardware/dolby" remote="github" revision="sony-1.4" />
 
-    <!--Devices Trees-->
-    <project path="device/samsung/d2x" remote="github" name="Infinity-X-Project/android_device_samsung_d2x" revision="infinity" />
-    <project path="device/samsung/d2s" remote="github" name="Infinity-X-Project/android_device_samsung_d2s" revision="infinity" />
-    <project path="device/samsung/d1" remote="github" name="Infinity-X-Project/android_device_samsung_d1" revision="infinity" />
-    <project path="device/samsung/d1x" remote="github" name="Infinity-X-Project/android_device_samsung_d1x" revision="infinity" />
-    <project path="device/samsung/beyond2lte" remote="github" name="Infinity-X-Project/android_device_samsung_beyond2lte" revision="infinity" />
-    <project path="device/samsung/beyond1lte" remote="github" name="Infinity-X-Project/android_device_samsung_beyond1lte" revision="infinity" />
-    <project path="device/samsung/beyond0lte" remote="github" name="Infinity-X-Project/android_device_samsung_beyond0lte" revision="infinity" />
-    <project path="device/samsung/beyondx" remote="github" name="Infinity-X-Project/android_device_samsung_beyondx" revision="infinity" />
-    <project path="device/samsung/f62" remote="github" name="Infinity-X-Project/android_device_samsung_f62" revision="infinity" />
-    <project path="device/samsung/exynos9820-common" remote="github" name="Infinity-X-Project/android_device_samsung_exynos9820-common" revision="infinity" />
-    <project path="kernel/samsung/exynos9820" remote="github" name="ProjectMatrixx-exynos9820/android_kernel_samsung_exynos9820" revision="kernelsu-16" />
+    <!-- Hardware OSS parts for Samsung -->
+    <project name="linux4-bringup-priv/android_hardware_samsung" path="hardware/samsung" remote="github" revision="lineage-23.2" />
+    <project name="linux4-bringup-priv/android_hardware_samsung_slsi_nfc" path="hardware/samsung/slsi/nfc" remote="github" revision="lineage-23.2" />
 
-    <!--Vendors Trees-->
-    <project name="android_vendor_samsung_beyond0lte"        path="vendor/samsung/beyond0lte"        remote="dependencies"       revision="lineage-22.2" />
-    <project name="android_vendor_samsung_beyond1lte"        path="vendor/samsung/beyond1lte"        remote="dependencies"       revision="lineage-22.2" />
-    <project name="android_vendor_samsung_beyond2lte"        path="vendor/samsung/beyond2lte"        remote="dependencies"       revision="lineage-22.2" />
-    <project name="android_vendor_samsung_beyondx"           path="vendor/samsung/beyondx"           remote="dependencies"       revision="lineage-22.2" />
-    <project name="android_vendor_samsung_d1"                path="vendor/samsung/d1"                remote="dependencies"       revision="lineage-22.2" />
-    <project name="android_vendor_samsung_d1x"               path="vendor/samsung/d1x"               remote="dependencies"       revision="lineage-22.2" />
-    <project name="android_vendor_samsung_d2s"               path="vendor/samsung/d2s"               remote="dependencies"       revision="lineage-22.2" />
-    <project name="android_vendor_samsung_d2x"               path="vendor/samsung/d2x"               remote="dependencies"       revision="lineage-22.2" />
-    <project name="android_vendor_samsung_f62"               path="vendor/samsung/f62"               remote="dependencies"       revision="lineage-22.2" />
-    <project name="android_vendor_samsung_exynos9820-common" path="vendor/samsung/exynos9820-common" remote="dependencies"       revision="lineage-22.2" />
+    <!-- Kernel for exynos9820 -->
+    <project name="ProjectMatrixx-exynos9820/android_kernel_samsung_exynos9820" path="kernel/samsung/exynos9820" remote="github" revision="ksunext-16" />
 
-    <!-- Dependencies -->
-    <project name="android_device_samsung_slsi_sepolicy"               path="device/samsung_slsi/sepolicy"            remote="linaro"        revision="lineage-22.2" />
-    <project name="android_hardware_samsung"                           path="hardware/samsung"                        remote="hardware"        revision="lineage-22.2" />
-    <project name="android_hardware_samsung_slsi-linaro_graphics"      path="hardware/samsung_slsi-linaro/graphics"   remote="linaro"        revision="lineage-22.2" />
-    <project name="android_hardware_samsung_slsi-linaro_config"        path="hardware/samsung_slsi-linaro/config"     remote="linaro"        revision="lineage-22.2" />
-    <project name="android_hardware_samsung_slsi-linaro_exynos"        path="hardware/samsung_slsi-linaro/exynos"     remote="linaro"        revision="lineage-22.2" />
-    <project name="android_hardware_samsung_slsi-linaro_openmax"       path="hardware/samsung_slsi-linaro/openmax"    remote="linaro"        revision="lineage-22.2" />
-    <project name="android_hardware_samsung_slsi-linaro_exynos5"       path="hardware/samsung_slsi-linaro/exynos5"    remote="linaro"        revision="lineage-22.2" />
-    <project name="android_hardware_samsung_slsi-linaro_interfaces"    path="hardware/samsung_slsi-linaro/interfaces" remote="linaro"        revision="lineage-22.2" />
-    
+    <!-- Linaro BSP -->
+    <project name="LineageOS/android_hardware_samsung_slsi-linaro_camera" path="hardware/samsung_slsi-linaro/camera" remote="github" revision="lineage-23.2" />
+    <project name="LineageOS/android_hardware_samsung_slsi-linaro_codec2" path="hardware/samsung_slsi-linaro/codec2" remote="github" revision="lineage-23.2" />
+    <project name="LineageOS/android_hardware_samsung_slsi-linaro_config" path="hardware/samsung_slsi-linaro/config" remote="github" revision="lineage-23.2" />
+    <project name="LineageOS/android_hardware_samsung_slsi-linaro_exynos" path="hardware/samsung_slsi-linaro/exynos" remote="github" revision="lineage-23.2" />
+    <project name="LineageOS/android_hardware_samsung_slsi-linaro_exynos5" path="hardware/samsung_slsi-linaro/exynos5" remote="github" revision="lineage-23.2" />
+    <project name="LineageOS/android_hardware_samsung_slsi-linaro_graphics" path="hardware/samsung_slsi-linaro/graphics" remote="github" revision="lineage-23.2" />
+    <project name="LineageOS/android_hardware_samsung_slsi-linaro_interfaces" path="hardware/samsung_slsi-linaro/interfaces" remote="github" revision="lineage-23.2" />
+    <project name="LineageOS/android_hardware_samsung_slsi-linaro_openmax" path="hardware/samsung_slsi-linaro/openmax" remote="github" revision="lineage-23.2" />
+
+    <!-- SLSI Sepolicy -->
+    <project name="linux4-bringup-priv/android_device_samsung_slsi_sepolicy" path="device/samsung_slsi/sepolicy" remote="github" revision="lineage-23.2" />
+
+    <!-- Vendor blobs for 982x -->
+    <project name="px-bin/android_vendor_samsung_beyond0lte" path="vendor/samsung/beyond0lte" remote="github" revision="lineage-23.0" />
+    <project name="px-bin/android_vendor_samsung_beyond1lte" path="vendor/samsung/beyond1lte" remote="github" revision="lineage-23.0" />
+    <project name="px-bin/android_vendor_samsung_beyond2lte" path="vendor/samsung/beyond2lte" remote="github" revision="lineage-23.0" />
+    <project name="px-bin/android_vendor_samsung_beyondx" path="vendor/samsung/beyondx" remote="github" revision="lineage-23.0" />
+    <project name="px-bin/android_vendor_samsung_d1" path="vendor/samsung/d1" remote="github" revision="lineage-23.0" />
+    <project name="px-bin/android_vendor_samsung_d1x" path="vendor/samsung/d1x" remote="github" revision="lineage-23.0" />
+    <project name="px-bin/android_vendor_samsung_d2s" path="vendor/samsung/d2s" remote="github" revision="lineage-23.0" />
+    <project name="px-bin/android_vendor_samsung_d2x" path="vendor/samsung/d2x" remote="github" revision="lineage-23.0" />
+    <project name="px-bin/android_vendor_samsung_exynos9820-common" path="vendor/samsung/exynos9820-common" remote="github" revision="lineage-23.0" />
+    <project name="px-bin/android_vendor_samsung_f62" path="vendor/samsung/f62" remote="github" revision="lineage-23.0" />
 </manifest>
