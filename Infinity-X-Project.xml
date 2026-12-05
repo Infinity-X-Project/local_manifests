@@ -36,7 +36,7 @@
     <project name="LineageOS/android_hardware_samsung_slsi-linaro_openmax" path="hardware/samsung_slsi-linaro/openmax" remote="github" revision="lineage-24.0" />
 
     <!-- SLSI Sepolicy -->
-    <project name="LineageOS/android_device_samsung_slsi_sepolicy" path="device/samsung_slsi/sepolicy" remote="github" revision="lineage-24.0" />
+    <project name="Infinity-X-Project/android_device_samsung_slsi_sepolicy" path="device/samsung_slsi/sepolicy" remote="infinity-x-ssh" revision="lineage-24.0" />
 
     <!-- Vendor blobs for 982x -->
     <project name="Infinity-X-Project/android_vendor_samsung_beyond0lte" path="vendor/samsung/beyond0lte" remote="github" revision="lineage-24.0" />
