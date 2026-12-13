@@ -2,6 +2,7 @@
 <manifest>
     <!-- GitHub over SSH, for the repos carrying the Panfrost work -->
     <remote name="infinity-x-ssh" fetch="ssh://git@github.com/" />
+    <remote name="rr-ssh" fetch="ssh://git@github.com/" />
 
     <!-- Device Trees -->
     <project name="Infinity-X-Project/android_device_samsung_beyond0lte" path="device/samsung/beyond0lte" remote="github" revision="infinity-qpr2" />
@@ -26,7 +27,7 @@
     <project name="LeDrew2017/android_kernel_samsung_exynos9820_mainline" path="kernel/samsung/exynos9820" remote="infinity-x-ssh" revision="panfrost-mainline" />
 
     <!-- Linaro BSP -->
-    <project name="LineageOS/android_hardware_samsung_slsi-linaro_camera" path="hardware/samsung_slsi-linaro/camera" remote="github" revision="lineage-24.0" />
+    <project name="RessurectedRemix/android_hardware_samsung_slsi-linaro_camera" path="hardware/samsung_slsi-linaro/camera" remote="rr-ssh" revision="panfrost-mainline" />
     <project name="Infinity-X-Project/android_hardware_samsung_slsi-linaro_codec2" path="hardware/samsung_slsi-linaro/codec2" remote="infinity-x-ssh" revision="panfrost-mainline" />
     <project name="Infinity-X-Project/android_hardware_samsung_slsi-linaro_config" path="hardware/samsung_slsi-linaro/config" remote="infinity-x-ssh" revision="panfrost-mainline" />
     <project name="Infinity-X-Project/android_hardware_samsung_slsi-linaro_exynos" path="hardware/samsung_slsi-linaro/exynos" remote="infinity-x-ssh" revision="panfrost-mainline" />
