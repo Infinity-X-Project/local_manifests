@@ -20,7 +20,7 @@
     <project name="LineageOS/android_hardware_samsung_slsi_nfc" path="hardware/samsung/slsi/nfc" remote="github" revision="lineage-24.0" />
 
     <!-- Kernel for exynos9820 -->
-    <project name="Infinity-X-Project/android_kernel_samsung_exynos9820" path="kernel/samsung/exynos9820" remote="github" revision="lineage-24.0" />
+    <project name="Infinity-X-Project/android_kernel_samsung_exynos9820" path="kernel/samsung/exynos9820" remote="github" revision="lineage-ksu" />
 
     <!-- Linaro BSP -->
     <project name="LineageOS/android_hardware_samsung_slsi-linaro_camera" path="hardware/samsung_slsi-linaro/camera" remote="github" revision="lineage-24.0" />
