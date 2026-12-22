@@ -16,7 +16,7 @@
     <project name="NothingHere69/hardware_dolby" path="hardware/dolby" remote="github" revision="16" />
 
     <!-- Hardware OSS parts for Samsung -->
-    <project name="LineageOS/android_hardware_samsung" path="hardware/samsung" remote="github" revision="lineage-24.0" />
+    <project name="Infinity-X-Project/android_hardware_samsung" path="hardware/samsung" remote="github" revision="infinity" />
     <project name="LineageOS/android_hardware_samsung_slsi_nfc" path="hardware/samsung/slsi/nfc" remote="github" revision="lineage-24.0" />
 
     <!-- Kernel for exynos9820 -->
