@@ -13,7 +13,7 @@
     <project name="Infinity-X-Project/android_device_samsung_f62" path="device/samsung/f62" remote="github" revision="infinity-qpr2" />
 
     <!-- Dolby -->
-    <project name="NothingHere69/hardware_dolby" path="hardware/dolby" remote="github" revision="16" />
+    <project name="RessurectedRemix/android_hardware_dolby" path="hardware/dolby" remote="github" revision="17" />
 
     <!-- Hardware OSS parts for Samsung -->
     <project name="Infinity-X-Project/android_hardware_samsung" path="hardware/samsung" remote="github" revision="infinity" />
